@@ -15,7 +15,7 @@
   "trustBlurb": "Personal archive room. Preview shell until the content DB is populated. Guest can browse.",
   "exploreExplainer": "Placeholder nests (letters · notes · essays · clips · archives · correspondence · field-notes · blackwall-desk). CTO schedules from the content DB when it lands. No invented Substack body copy. Save links, not content.",
   "stories": {
-    "enabled": true,
+    "enabled": false,
     "maxSeconds": 15,
     "maxBytes": 8000000
   },
@@ -227,5 +227,73 @@
     "following": true,
     "notifs": true
   },
-  "minAge": 18
+  "minAge": 18,
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#1a1a1a",
+    "scrim": "linear-gradient(180deg, rgba(26,26,26,.06) 0%, rgba(26,26,26,.04) 45%, rgba(26,26,26,.16) 75%, rgba(18,18,18,.34) 100%)",
+    "items": [
+      {
+        "id": "bw01",
+        "src": "/assets/hero/bw01-reading-room-1200.webp",
+        "srcSm": "/assets/hero/bw01-reading-room-600.webp",
+        "fallback": "/assets/hero/bw01-reading-room-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 45%",
+        "alt": "The domed Main Reading Room of the Library of Congress seen from above, with curved wooden desks in rings.",
+        "credit": "Carol M. Highsmith",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bw02",
+        "src": "/assets/hero/bw02-old-books-1200.webp",
+        "srcSm": "/assets/hero/bw02-old-books-600.webp",
+        "fallback": "/assets/hero/bw02-old-books-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A stack of four old leather bound books with red and gold page edges on a pale background.",
+        "credit": "Ch. Maderthoner",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG",
+        "modified": "cropped"
+      },
+      {
+        "id": "bw03",
+        "src": "/assets/hero/bw03-archive-drawers-1200.webp",
+        "srcSm": "/assets/hero/bw03-archive-drawers-600.webp",
+        "fallback": "/assets/hero/bw03-archive-drawers-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 40%",
+        "alt": "Old wooden archive drawers with handwritten paper labels at Einsiedeln Abbey.",
+        "credit": "MHM55",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einsiedeln_Abbey-old_wooden_archive_boxes-3.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bw04",
+        "src": "/assets/hero/bw04-quill-and-letter-1200.webp",
+        "srcSm": "/assets/hero/bw04-quill-and-letter-600.webp",
+        "fallback": "/assets/hero/bw04-quill-and-letter-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "40% 50%",
+        "alt": "A handwritten letter on cream paper with a feather quill pen and a small inkwell on a weathered wooden table.",
+        "credit": "Tool Dude8mm",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird_Feather_Feather_Paper_pen_Bird_feather_made_into_dipping_pen%2C_inkwell%2C_paper%2C_handwritten_letter%2C_inkblots%2C_etc._2505306_Edited_2020.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
